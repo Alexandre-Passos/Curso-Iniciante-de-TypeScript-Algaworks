@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "target": "es5",
+        "outDir": "src/JS",
+        "rootDir": "src/Ts",
+        "module": "commonjs",
+        "strict": true
+    },
+    "include": [
+        "src/**/*"
+    ]
+}
